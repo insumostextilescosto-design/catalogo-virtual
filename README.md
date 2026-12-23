@@ -10,7 +10,7 @@ Después del primer despliegue, selecciona la rama `gh-pages` y `/ (root)` en **
 
 ## Datos
 
-El Excel aporta los 9 productos, precios y colores; cada producto tiene ID único estable. WhatsApp: +57 315 251 0570. Las variantes sin foto propia muestran la muestra disponible con el indicador de color.
+El Excel aporta los 9 productos, precios y colores; cada producto tiene ID único estable. WhatsApp: +57 317 251 0570. Las variantes sin foto propia muestran la muestra disponible con el indicador de color.
 
 El PDF indica $1.270 por metro para encajes, mientras que el Excel detalla valores entre $1.200 y $1.750. `index.html` usa el desglose del Excel.
 
